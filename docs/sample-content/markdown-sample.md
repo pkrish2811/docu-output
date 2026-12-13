@@ -45,11 +45,7 @@ Cras lacinia, nulla a condimentum feugiat, diam turpis molestie magna, vel aliqu
 
 [Gmail](https://mail.google.com/mail/u/0/#inbox)
 
-[See link](/README.md)
-
 ![Ice cream cones](media/Screenshot%202025-02-11%20213726.png)
-
-<img src="media/Screenshot 2025-02-11 213726.png" width="50px"></img>
 
 ###### Heading 6 Code block
 
